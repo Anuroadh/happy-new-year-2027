@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Happy New Year 2027, my love</title>
+<meta name="claude:search" content="A New Year 2027 greeting card for a girlfriend. Swipe or drag to flip through five pages of love notes, promises and wishes while heart-shaped fireworks burst in a night sky. A romantic digital e-card.">
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=Fraunces:opsz,wght@9..144,600&display=swap" rel="stylesheet">
+<style>
+:root{--night:#1c0f36;--dusk:#53215a;--gold:#ffd27d;--paper:#fff6ee;--ink:#432142;color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box;margin:0}
+html{height:100%;background:var(--night);scroll-padding-top:env(safe-area-inset-top,0px)}
+body{min-height:100%;display:grid;place-items:center;align-content:center;padding:12px;overflow-x:hidden;background:radial-gradient(circle at 50% 110%,var(--dusk),var(--night) 70%);font-family:Fraunces,Georgia,serif}
+canvas{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:2}
+.card{position:relative;width:min(100%,600px);height:min(880px,calc(100dvh - 80px));perspective:2000px}
+.page,.cover{position:absolute;inset:0;border-radius:6px 18px 18px 6px;box-shadow:0 8px 24px #0005;transform-origin:left;backface-visibility:hidden;transition:transform .9s ease,visibility .9s}
+.page{background:var(--paper);color:var(--ink);padding:32px;display:flex;flex-direction:column;justify-content:center;gap:20px;overflow:hidden;font:600 clamp(1.55rem,6.8vw,2.15rem)/1.3 Caveat,cursive}
+h2{font:600 clamp(1.5rem,6.4vw,2.1rem) Fraunces,Georgia,serif}
+ul{padding-left:1.1em}li{margin-bottom:10px}
+.letter{justify-content:safe center;overflow-y:auto;padding:22px;gap:.6em}
+html,body{touch-action:pan-y pinch-zoom}
+body{user-select:none;-webkit-user-select:none;cursor:grab}
+#count{margin-top:18px;color:var(--paper);font-size:.95rem}
+.yes{font:600 .95rem Fraunces,Georgia,serif;background:var(--gold);color:var(--ink);border:0;border-radius:99px;padding:11px 20px;cursor:pointer}
+.yes{align-self:center}
+.turned{transform:rotateY(-180deg);visibility:hidden}
+.cover{
+  width:100%;border:2px solid #ffd27d66;
+  isolation:isolate;background:#35164d;
+  color:var(--gold);font:600 1.35rem Fraunces,Georgia,serif;display:flex;
+  flex-direction:column;align-items:center;justify-content:center;gap:clamp(14px,3vh,28px);
+  padding:clamp(28px,7vh,58px) 24px;overflow:hidden;cursor:pointer;
+  transform-origin:left;backface-visibility:hidden;transition:transform 1.1s ease,visibility 1.1s}
+.cover-video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;
+  object-position:center;z-index:0;opacity:.24;pointer-events:none}
+.cover:before,.cover:after{content:"";position:absolute;border:1px solid rgba(255,210,125,.25);border-radius:50%;pointer-events:none;z-index:1}
+.cover:before{width:min(78vw,520px);height:min(78vw,520px);box-shadow:0 0 40px rgba(255,210,125,.06)}
+.cover:after{width:min(64vw,430px);height:min(64vw,430px);border-style:dashed}
+.cover-top,.year,.cover-bottom{position:relative;z-index:2}
+.cover-top{display:flex;align-items:center;gap:12px;text-transform:uppercase;letter-spacing:.18em;font-size:clamp(.7rem,2.5vw,.95rem);color:#ffe7ad}
+.cover-top:before,.cover-top:after{content:"";width:32px;height:1px;background:linear-gradient(90deg,transparent,#ffd27d)}
+.cover-top:after{transform:rotate(180deg)}
+.year{font-size:clamp(7.5rem,min(34vw,25vh),12rem);line-height:.72;letter-spacing:-.08em;
+  text-shadow:0 8px 28px rgba(255,210,125,.16);text-align:center}
+.year span{display:block;font-size:.5em;line-height:.8;letter-spacing:.02em}
+.cover-bottom{margin-top:clamp(8px,2vh,20px);text-align:center}
+.cover-bottom small{display:block;font:600 clamp(1.05rem,4vw,1.35rem) Caveat,cursive;color:var(--paper)}
+.open-hint{display:flex;align-items:center;justify-content:center;gap:10px;margin-top:14px;
+  text-transform:uppercase;letter-spacing:.12em;font-size:.66rem;color:#ffe7ad}
+.open-hint:before,.open-hint:after{content:"";width:22px;height:1px;background:#ffd27d99}
+button:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){.page,.cover{transition:none}}
+@media (max-height:600px){body{padding:8px}.card{height:calc(100dvh - 16px)}.page{padding:18px;gap:12px}.letter{padding:18px}}
+</style>
+</head>
+<body>
+<canvas aria-hidden="true"></canvas>
+<main class="card">
+  <section class="page letter">
+    <p>Happy New Year Mero Kanxu Sano Baccha ❤️🥹</p>
+    <p>Another year but us together and I just want you to know how grateful I am to have you in my life. No achatgpt or ai hai tbh im so grateful to have you trulyyy with no liesss immm soo happy we met again and again after years j vayeni i believe not just believe but i know its gods plan maybe gods want us to see together forever ani i hope you want me forever too ahow iam or how ill be mero childful behavior mero anger mero unfunny things or maybe unfunny me tara i hope u love me as i do but not more than me hehehe.</p>
+    <p>Thank you for being you and for making my life day and everything excellent i wish you endless happiness success good health good money and everything you wish no matter what this year bring for us our lives but ill always be there to cheer you love you help you and aobv with no doubt make you feel irritate and angry.</p>
+    <p>Another year without tmi sanga but its just a gods plan to make us stronger for future days and future us obv together.Happy New Year 2027 meroo pyarooo manxe and my whole heart I lovee youuu soo muchhhh😘😘😘😘😘😘😘😘😘😘😘😘😘</p>
+  </section>
+  <section class="page">
+    <h2>Why I’m grateful to have you</h2>
+    <ul><li>Your laugh even at my worsta and unfunny jokes</li>
+      <li>How you listen when i talk jpt</li>
+      <li>Bad days feel better and great with you</li>
+      <li>You make me feel like a child maybe urs child</li>
+      <li>And Last you love me so much which i know and im soo sosososososos sososos greatefull hapappyyy blesseedd luckkyyy and always love me and have same feelings for me always</li></ul>
+  </section>
+  <section class="page">
+    <h2>My promises for 2027</h2>
+    <ul><li>Ill make time for you even on busy days which i obv do jaele</li>
+      <li>Ill listen tmlai first j kura mani</li>
+      <li>Ill control my anger obv the main thing and im doing aaele if you saw</li>
+      <li>Ani last and sweeet ill always compliment you make you feel special with words</li></ul>
+  </section>
+  <section class="page">
+    <h2>Our 2027 wish list</h2>
+    <ul><li>So this page is for our wish list together but we are not together but my wish will be with me kina vane its a manifestation and manifest arent told umahhh</li></ul>
+  </section>
+  <section class="page">
+    <h2 id="lastHeading">One last thing or questions</h2>
+    <p id="ask">Will you be my favourite person in 2027 too Will you be with me forever Will you be my wifeyy in futuree?</p>
+    <button type="button" class="yes" id="yesButton">Yes, always</button>
+  </section>
+  <button type="button" class="cover">
+    <!-- Replace replace-with-video.mp4 with your 15-20 second video file -->
+    <video class="cover-video" autoplay muted loop playsinline>
+      <source src="Mylove.mp4" type="video/mp4">
+    </video>
+    <span class="cover-top">Happy New Year</span>
+    <span class="year">20<span>27</span></span>
+    <span class="cover-bottom">
+      <small>for my favourite person</small>
+      <span class="open-hint">swipe to open</span>
+    </span>
+  </button>
+</main>
+<p id="count" aria-live="polite"></p>
+<script>
+const c=document.querySelector('canvas'),x=c.getContext('2d');
+const calm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+let p=[],running=false;
+function size(){const d=devicePixelRatio||1;c.width=innerWidth*d;c.height=innerHeight*d;x.setTransform(d,0,0,d,0,0)}
+addEventListener('resize',size);size();
+function burst(bx,by,heart){
+  if(calm)return;
+  const color=['#ff6f91','#ffd27d','#c9a2ff','#ff9f7a'][Math.random()*4|0];
+  for(let i=0;i<70;i++){
+    const t=i/70*Math.PI*2,s=1+Math.random()*3;
+    const vx=heart?16*Math.sin(t)**3*.22:Math.cos(t)*s;
+    const vy=heart?-(13*Math.cos(t)-5*Math.cos(2*t)-2*Math.cos(3*t)-Math.cos(4*t))*.22:Math.sin(t)*s;
+    p.push({x:bx,y:by,vx,vy,l:1,color});
+  }
+  if(!running){running=true;requestAnimationFrame(draw)}
+}
+function draw(){
+  x.clearRect(0,0,innerWidth,innerHeight);
+  p=p.filter(q=>q.l>0);
+  for(const q of p){
+    q.x+=q.vx;q.y+=q.vy;q.vx*=.965;q.vy=q.vy*.965+.03;q.l-=.012;
+    x.globalAlpha=Math.max(q.l,0);x.fillStyle=q.color;
+    x.beginPath();x.arc(q.x,q.y,2.4,0,Math.PI*2);x.fill();
+  }
+  if(p.length)requestAnimationFrame(draw);else running=false;
+}
+const sheets=[document.querySelector('.cover'),...document.querySelectorAll('.page')];
+const count=document.getElementById('count'),card=document.querySelector('.card'),last=sheets.length-1;
+let at=0,start=null,drag=null,dragged=false;
+function go(n){
+  at=n;
+  sheets.forEach((s,k)=>{s.style.zIndex=sheets.length-k;s.classList.toggle('turned',k<at);s.inert=k!==at});
+  count.textContent=at?'Page '+at+' of '+last:'Swipe left to open';
+}
+function turn(n){
+  if(n<0||n>last||n===at)return;
+  const opening=at===0;
+  go(n);
+  if(opening)party();
+}
+function party(){for(let i=0;i<7;i++)setTimeout(()=>burst(innerWidth*(.15+Math.random()*.7),innerHeight*(.1+Math.random()*.45),i%2===0),i*400)}
+const coverVideo=document.querySelector('.cover-video');
+let audioUnlocked=false;
+async function playCoverWithSound(){
+  if(!coverVideo)return;
+  coverVideo.muted=false;
+  try{
+    await coverVideo.play();
+    audioUnlocked=!coverVideo.paused&&!coverVideo.muted;
+  }catch{
+    coverVideo.muted=true;
+    audioUnlocked=false;
+  }
+}
+async function openWithSound(){
+  if(!audioUnlocked)await playCoverWithSound();
+  if(audioUnlocked&&!dragged)turn(1);
+}
+sheets[0].onclick=()=>{if(!dragged)openWithSound()};
+addEventListener('pointerdown',e=>{
+  if(e.isPrimary&&e.button===0){
+    playCoverWithSound();
+    if(at===0&&!audioUnlocked)return;
+    start={x:e.clientX,y:e.clientY,t:e.timeStamp};
+    dragged=false
+  }
+});
+addEventListener('pointermove',e=>{
+  if(!start||!e.isPrimary)return;
+  const dx=e.clientX-start.x;
+  if(!drag){
+    if(Math.abs(dx)<8||Math.abs(dx)<Math.abs(e.clientY-start.y))return;
+    dragged=true;
+    const forward=dx<0;
+    if(forward?at===last:at===0)return;
+    drag={forward,sheet:sheets[forward?at:at-1],p:0};
+    document.body.setPointerCapture(e.pointerId);
+  }
+  drag.p=Math.min(Math.max((drag.forward?-dx:dx)/card.offsetWidth,0),1);
+  const angle=-90*(drag.forward?drag.p:1-drag.p);
+  Object.assign(drag.sheet.style,{transition:'none',visibility:'visible',transform:`rotateY(${angle}deg)`,filter:`brightness(${1+angle/360})`});
+});
+function release(e){
+  if(drag){
+    const speed=Math.abs(e.clientX-start.x)/(e.timeStamp-start.t);
+    const done=e.type==='pointerup'&&(drag.p>.25||(drag.p>.05&&speed>.4));
+    Object.assign(drag.sheet.style,{transition:'',visibility:'',transform:'',filter:''});
+    if(done)turn(at+(drag.forward?1:-1));
+  }
+  start=drag=null;
+  setTimeout(()=>dragged=false);
+}
+addEventListener('pointerup',release);
+addEventListener('pointercancel',release);
+addEventListener('keydown',e=>{if(e.key==='ArrowRight')turn(at+1);if(e.key==='ArrowLeft')turn(at-1)});
+document.querySelector('.yes').onclick=()=>{document.getElementById('lastHeading').hidden=true;document.getElementById('yesButton').hidden=true;document.getElementById('ask').textContent='Best year 2026 and I know every year with you is beautiful and great. I love you so much mero mutu ❤️❤️😘😘💋💋💋🫀.';party()};
+go(0);
+const letter=document.querySelector('.letter');
+function fitPages(){
+  let f=Math.min(34,innerHeight/22);
+  letter.style.fontSize=f+'px';
+  while(f>12&&letter.scrollHeight>letter.clientHeight)letter.style.fontSize=--f+'px';
+  document.querySelectorAll('.page:not(.letter)').forEach(page=>{
+    page.style.fontSize='';
+    const heading=page.querySelector('h2');
+    if(heading)heading.style.fontSize='';
+    let size=page.scrollHeight>page.clientHeight?Math.min(34,innerHeight/22):null;
+    if(size){
+      page.style.fontSize=size+'px';
+      if(heading)heading.style.fontSize=Math.max(14,size*.72)+'px';
+      while(size>12&&(page.scrollHeight>page.clientHeight||heading?.scrollHeight>heading?.clientHeight)){
+        size--;
+        page.style.fontSize=size+'px';
+        if(heading)heading.style.fontSize=Math.max(14,size*.72)+'px';
+      }
+    }
+  });
+}
+addEventListener('resize',fitPages);document.fonts.addEventListener('loadingdone',fitPages);fitPages();
+addEventListener('click',e=>{if(!dragged&&!e.target.closest('button'))burst(e.clientX,e.clientY,true)});
+setTimeout(()=>burst(innerWidth/2,innerHeight*.14,true),600);
+</script>
+</body>
+</html>

@@ -143,15 +143,27 @@ function turn(n){
 }
 function party(){for(let i=0;i<7;i++)setTimeout(()=>burst(innerWidth*(.15+Math.random()*.7),innerHeight*(.1+Math.random()*.45),i%2===0),i*400)}
 const coverVideo=document.querySelector('.cover-video');
-function playCoverWithSound(){
+let audioUnlocked=false;
+async function playCoverWithSound(){
   if(!coverVideo)return;
   coverVideo.muted=false;
-  coverVideo.play().catch(()=>{coverVideo.muted=true});
+  try{
+    await coverVideo.play();
+    audioUnlocked=!coverVideo.paused&&!coverVideo.muted;
+  }catch{
+    coverVideo.muted=true;
+    audioUnlocked=false;
+  }
 }
-sheets[0].onclick=()=>{if(!dragged)turn(1)};
+async function openWithSound(){
+  if(!audioUnlocked)await playCoverWithSound();
+  if(audioUnlocked&&!dragged)turn(1);
+}
+sheets[0].onclick=()=>{if(!dragged)openWithSound()};
 addEventListener('pointerdown',e=>{
   if(e.isPrimary&&e.button===0){
     playCoverWithSound();
+    if(at===0&&!audioUnlocked)return;
     start={x:e.clientX,y:e.clientY,t:e.timeStamp};
     dragged=false
   }
